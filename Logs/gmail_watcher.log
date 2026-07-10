@@ -1,0 +1,86 @@
+[2026-07-07 17:56:39Z] ERROR during authentication: FileNotFoundError: Missing credentials.json. Download an OAuth 'Desktop app' client from Google Cloud Console (Gmail API enabled) and save it here.
+Traceback (most recent call last):
+  File "E:\Digital FTE\AI_Employee_Vault\gmail_watcher.py", line 303, in main
+    service = get_service()
+  File "E:\Digital FTE\AI_Employee_Vault\gmail_watcher.py", line 122, in get_service
+    raise FileNotFoundError(
+    ...<3 lines>...
+    )
+FileNotFoundError: Missing credentials.json. Download an OAuth 'Desktop app' client from Google Cloud Console (Gmail API enabled) and save it here.
+
+[2026-07-07 18:06:54Z] ERROR during authentication: FileNotFoundError: Missing credentials.json. Download an OAuth 'Desktop app' client from Google Cloud Console (Gmail API enabled) and save it here.
+Traceback (most recent call last):
+  File "E:\Digital FTE\AI_Employee_Vault\gmail_watcher.py", line 303, in main
+    service = get_service()
+  File "E:\Digital FTE\AI_Employee_Vault\gmail_watcher.py", line 122, in get_service
+    raise FileNotFoundError(
+    ...<3 lines>...
+    )
+FileNotFoundError: Missing credentials.json. Download an OAuth 'Desktop app' client from Google Cloud Console (Gmail API enabled) and save it here.
+
+[2026-07-07 19:41:42Z] ERROR during authentication: FileNotFoundError: Missing credentials.json. Download an OAuth 'Desktop app' client from Google Cloud Console (Gmail API enabled) and save it here.
+Traceback (most recent call last):
+  File "E:\Digital FTE\AI_Employee_Vault\gmail_watcher.py", line 303, in main
+    service = get_service()
+  File "E:\Digital FTE\AI_Employee_Vault\gmail_watcher.py", line 122, in get_service
+    raise FileNotFoundError(
+    ...<3 lines>...
+    )
+FileNotFoundError: Missing credentials.json. Download an OAuth 'Desktop app' client from Google Cloud Console (Gmail API enabled) and save it here.
+
+[2026-07-07 19:43:25Z] ERROR during authentication: FileNotFoundError: Missing credentials.json. Download an OAuth 'Desktop app' client from Google Cloud Console (Gmail API enabled) and save it here.
+Traceback (most recent call last):
+  File "E:\Digital FTE\AI_Employee_Vault\gmail_watcher.py", line 303, in main
+    service = get_service()
+  File "E:\Digital FTE\AI_Employee_Vault\gmail_watcher.py", line 122, in get_service
+    raise FileNotFoundError(
+    ...<3 lines>...
+    )
+FileNotFoundError: Missing credentials.json. Download an OAuth 'Desktop app' client from Google Cloud Console (Gmail API enabled) and save it here.
+
+[2026-07-07 19:44:02Z] ERROR during authentication: FileNotFoundError: Missing credentials.json. Download an OAuth 'Desktop app' client from Google Cloud Console (Gmail API enabled) and save it here.
+Traceback (most recent call last):
+  File "E:\Digital FTE\AI_Employee_Vault\gmail_watcher.py", line 303, in main
+    service = get_service()
+  File "E:\Digital FTE\AI_Employee_Vault\gmail_watcher.py", line 122, in get_service
+    raise FileNotFoundError(
+    ...<3 lines>...
+    )
+FileNotFoundError: Missing credentials.json. Download an OAuth 'Desktop app' client from Google Cloud Console (Gmail API enabled) and save it here.
+
+[2026-07-07 19:51:31Z] Gmail watcher started (query: 'is:unread is:important', 0 ids known)
+[2026-07-07 19:51:39Z] Saved new email 19afe2b0df9b4042 -> EMAIL_your-link-verification-code-254-376_19afe2b0df9b4042.md
+[2026-07-07 19:51:40Z] Saved new email 19af8d6371855389 -> EMAIL_verify-your-email_19af8d6371855389.md
+[2026-07-07 19:51:40Z] Saved new email 195fc897bf28e4c0 -> EMAIL_verify-your-email-address_195fc897bf28e4c0.md
+[2026-07-07 19:51:41Z] Saved new email 194642791e6d28d3 -> EMAIL_no-subject_194642791e6d28d3.md
+[2026-07-07 19:51:41Z] Saved new email 192e313abc5372c3 -> EMAIL_verify-your-email-address_192e313abc5372c3.md
+[2026-07-07 19:51:41Z] Saved new email 19243ff42edd5022 -> EMAIL_no-subject_19243ff42edd5022.md
+[2026-07-07 19:51:42Z] Saved new email 191f041666f5b7dc -> EMAIL_github-a-third-party-github-application-has-been-a_191f041666f5b7dc.md
+[2026-07-07 19:51:42Z] Saved new email 191e71eabab911ec -> EMAIL_fwd-document-shared-with-you-id-card-template-4-fa_191e71eabab911ec.md
+[2026-07-07 19:51:43Z] Saved new email 191e71b57f0f2aff -> EMAIL_fwd-document-shared-with-you-id-card-template-4-fa_191e71b57f0f2aff.md
+[2026-07-07 19:51:43Z] Single pass complete — 9 new email(s).
+[2026-07-08 14:05:14Z] Gmail watcher started (query: 'is:unread is:important', 9 ids known)
+[2026-07-08 14:28:23Z] Gmail watcher stopped by user.
+[2026-07-08 14:32:04Z] Gmail watcher started (query: 'is:unread is:important', 9 ids known)
+[2026-07-08 14:48:07Z] Gmail watcher stopped by user.
+[2026-07-08 14:56:12Z] Gmail watcher started (query: 'is:unread is:important', 9 ids known)
+[2026-07-08 14:56:14Z] Single pass complete — 0 new email(s).
+2026-07-08 20:05:06,765 - INFO - Please visit this URL to authorize this application: https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=480425855788-6krg2bl3goqd8ootpcbidpo7b7eao96r.apps.googleusercontent.com&redirect_uri=http%3A%2F%2Flocalhost%3A50091%2F&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fgmail.readonly&state=q90srmPGuGA9rsZbzyUaANpSWCCId9&code_challenge=ImjzZGNbc7d6xQs0hAZ_m8Fq_R5bE4KAqRcq4m3WQqk&code_challenge_method=S256&access_type=offline
+2026-07-08 20:05:22,874 - INFO - "GET /?state=q90srmPGuGA9rsZbzyUaANpSWCCId9&iss=https://accounts.google.com&code=4/0AdkVLPzW9Z0RGeUBDnjVlKQ8dgg1DuYmosn9HyH8QaHscFSXeJlsV6LW9CZuseb1c4hVdQ&scope=https://www.googleapis.com/auth/gmail.readonly HTTP/1.1" 200 65
+2026-07-08 20:05:24,165 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-07-08 20:05:24,182 - INFO - Gmail watcher started with query: is:unread
+2026-07-08 20:05:27,062 - INFO - Created file: E:\Digital FTE\AI_Employee_Vault\Needs_Action\EMAIL_Test_email_19f4228ea5586a2e.md
+2026-07-08 20:05:27,396 - INFO - Created file: E:\Digital FTE\AI_Employee_Vault\Needs_Action\EMAIL_hello_test_email_19f42129135d516e.md
+2026-07-08 20:05:27,838 - INFO - Created file: E:\Digital FTE\AI_Employee_Vault\Needs_Action\EMAIL_Security_alert_19f3e22c75249266.md
+2026-07-08 20:05:28,271 - INFO - Created file: E:\Digital FTE\AI_Employee_Vault\Needs_Action\EMAIL_2-Step_Verification_turned_on_19f3de628abe2d4e.md
+2026-07-08 20:05:29,073 - INFO - Created file: E:\Digital FTE\AI_Employee_Vault\Needs_Action\EMAIL__I_will_teach_you_programming_for_free__19f3d52625f186ed.md
+2026-07-08 20:05:29,493 - INFO - Created file: E:\Digital FTE\AI_Employee_Vault\Needs_Action\EMAIL___Hiring____Web_Developer___40____60_Hourly___19f382c6747278e2.md
+2026-07-08 20:05:29,890 - INFO - Created file: E:\Digital FTE\AI_Employee_Vault\Needs_Action\EMAIL_We_see_you_designing_amazing_things___19f372ca05eb1dd4.md
+2026-07-08 20:05:30,304 - INFO - Created file: E:\Digital FTE\AI_Employee_Vault\Needs_Action\EMAIL__These_are_my_disappointing_f_m_2026_results__A_little_late__19f32ff263d793b1.md
+2026-07-08 20:05:30,694 - INFO - Created file: E:\Digital FTE\AI_Employee_Vault\Needs_Action\EMAIL__I_Know_the_Basics__but_I_Still_Can_t_Build_Programs__19f2ddc717f5c2be.md
+2026-07-08 20:05:31,047 - INFO - Created file: E:\Digital FTE\AI_Employee_Vault\Needs_Action\EMAIL_More_access_to_advanced_tools_19f290c12af8b685.md
+2026-07-08 21:42:25,920 - INFO - Please visit this URL to authorize this application: https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=480425855788-6krg2bl3goqd8ootpcbidpo7b7eao96r.apps.googleusercontent.com&redirect_uri=http%3A%2F%2Flocalhost%3A50354%2F&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fgmail.modify&state=R0QQIQY4wXqJVk3FsdzNlkPRevxkVn&code_challenge=qxyHXJWeGhmdFbgkAuuSh0uHXd90AcXHXDXL-rSHQkk&code_challenge_method=S256&access_type=offline
+2026-07-08 21:43:02,768 - INFO - "GET /?state=R0QQIQY4wXqJVk3FsdzNlkPRevxkVn&iss=https://accounts.google.com&code=4/0AdkVLPzxkOjZLQmjbTwwWuTi6x8klM0Bc0mKId7kWQmtEeT0kcDqRbGCAf0R1DbQS7ugeQ&scope=https://www.googleapis.com/auth/gmail.modify HTTP/1.1" 200 65
+2026-07-08 21:43:06,690 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-07-08 21:43:06,829 - INFO - Gmail watcher started with query: is:unread
+2026-07-08 21:43:10,904 - INFO - Created file: E:\Digital FTE\AI_Employee_Vault\Needs_Action\EMAIL_Security_alert_19f4243328d38e0b.md
